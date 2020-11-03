@@ -3,7 +3,6 @@ pragma solidity ^0.6.6;
 
 import "./USMTemplate.sol";
 import "./oracles/MedianOracle.sol";
-// import "@nomiclabs/buidler/console.sol";
 
 contract USM is USMTemplate, MedianOracle {
     uint private constant NUM_UNISWAP_PAIRS = 3;
